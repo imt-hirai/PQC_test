@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ホーム | PQC Login Demo</title><link rel="stylesheet" href="/style.css"></head>
+<body data-page="home"><main>
+<h1>ようこそ、<span id="name">…</span> さん</h1>
+<h2 class="sec">ログイン認証 (ポスト量子署名)</h2>
+<dl>
+  <dt>署名方式</dt><dd id="algo">…</dd>
+  <dt>公開鍵サイズ</dt><dd id="pk">…</dd>
+  <dt>署名サイズ</dt><dd id="sig">…</dd>
+  <dt>今回送った署名</dt><dd id="lsig">…</dd>
+  <dt>保存された公開鍵</dt><dd id="pkhead">…</dd>
+  <dt>パスワード送信</dt><dd id="pw">…</dd>
+</dl>
+<div class="sizes" id="cmp">…</div>
+<h2 class="sec">この接続のTLS</h2>
+<dl>
+  <dt>PQ鍵交換</dt><dd id="pq">…</dd>
+  <dt>鍵交換方式</dt><dd id="kx">…</dd>
+  <dt>TLSバージョン</dt><dd id="ver">…</dd>
+  <dt>暗号スイート</dt><dd id="cs">…</dd>
+</dl>
+<small>※ TLS のサーバー証明書の署名は従来の ECDSA です(ここだけPQ化されていません)。</small>
+<button id="out" class="sub" type="button">ログアウト</button>
+<div id="m" class="msg" role="status"></div>
+</main><script src="/app.js"></script></body></html>

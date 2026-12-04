@@ -1,0 +1,9 @@
+services:
+  pq-login:
+    build: .
+    ports:
+      - "9443:9443"   # HTTPS (PQハイブリッドTLS 1.3)
+      - "9080:9080"   # HTTP -> HTTPS リダイレクト
+    volumes:
+      - ./data:/app/data   # pq_users.json (公開鍵のみ) と自己署名証明書
+    user: "${UID:-1000}:${GID:-1000}"

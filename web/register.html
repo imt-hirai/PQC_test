@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>アカウント作成 | PQC Login Demo</title><link rel="stylesheet" href="/style.css"></head>
+<body data-page="register"><main>
+<h1>アカウント作成 <small class="inl">(ML-DSA)</small></h1>
+<form id="f" autocomplete="off">
+  <label for="u">ユーザー名 (3〜32文字、英数字 . _ -)</label>
+  <input id="u" required minlength="3" maxlength="32" pattern="[A-Za-z0-9_.\-]+" autocomplete="username">
+  <label for="p">パスワード (8文字以上)</label>
+  <input id="p" type="password" required minlength="8" maxlength="128" autocomplete="new-password">
+  <label for="p2">パスワード (確認)</label>
+  <input id="p2" type="password" required minlength="8" autocomplete="new-password">
+  <button id="btn" type="submit">アカウントを作成</button>
+  <div id="m" class="msg" role="status"></div>
+  <div id="sizes" class="sizes" hidden></div>
+</form>
+<small>パスワードはこの端末内で ML-DSA 鍵に変換され、サーバーには<b>公開鍵だけ</b>が送られます。</small>
+<div class="link"><a href="/login.html">ログイン画面へ</a></div>
+</main><script src="/wasm_exec.js"></script><script src="/app.js"></script></body></html>
